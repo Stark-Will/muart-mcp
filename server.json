@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Stark-Will/muart-api",
+  "title": "Muart API — AI Image, Video & Audio Generation MCP",
+  "description": "Remote Streamable HTTP MCP server for AI image, video, and audio generation via Muart API.",
+  "websiteUrl": "https://muart.ai/guides/mcp-ai-media-server",
+  "repository": {
+    "url": "https://github.com/Stark-Will/muart-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://muart.ai/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer API key from https://muart.ai/keys (format: Bearer mu_...)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
