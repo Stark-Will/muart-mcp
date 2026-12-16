@@ -1,5 +1,7 @@
 # Muart API — Remote MCP Server (`https://muart.ai/mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-stark-will-muart-mcp-360afd47/badge.svg)](https://www.tensorblock.co/mcp/servers/github-stark-will-muart-mcp-360afd47)
+
 Stateless, first-party **Streamable HTTP** Model Context Protocol (MCP) server for multimodal AI media generation (**image, video, and audio**) powered by **[Muart API](https://muart.ai/)**.
 
 Zero local `npx`, Python, or Docker wrappers required — connect Claude Code, Cursor, Codex, Windsurf, or any MCP-compatible client directly to `https://muart.ai/mcp`.
